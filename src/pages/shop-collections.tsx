@@ -73,11 +73,11 @@ export async function getStaticProps() {
     [title, 'lilium-trousers'],
     [title, 'susan-dress'],
     [title, 'lina-hand-painted-scarf'],
-    [title, 'erica-sweatshirt'],
+      /* [title, 'erica-sweatshirt'], */
     [title, 'aster-frill'],
     [title, 'gea-cream'],
     [title, 'ivy-cream'],
-    [title, 'raisa-dress'],
+      /* [title, 'raisa-dress'], */
     [title, 'hebe-socks'],
     [title, 'adel-jacket'],
     [title, 'calla-cream'],
